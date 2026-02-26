@@ -52,4 +52,5 @@ maximize = true
 title = ghostty
 background = #000000
 font-family = JetBrains Mono NL
+window-padding-x = 12
 
