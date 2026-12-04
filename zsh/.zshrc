@@ -119,3 +119,17 @@ export BUN_INSTALL="/home/spburtsev/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 
+
+# fnm
+FNM_PATH="/home/spb/.local/share/fnm"
+if [ -d "$FNM_PATH" ]; then
+  export PATH="$FNM_PATH:$PATH"
+  eval "$(fnm env --shell zsh)"
+fi
+
+# claude
+alias claude-personal='CLAUDE_CONFIG_DIR="$HOME/.claude-personal" command claude'
+alias claude-work='CLAUDE_CONFIG_DIR="$HOME/.claude-work" command claude'
+alias claude='echo "Use claude-personal or claude-work"'
+export KH_KUBECONFIG="$HOME/kairos/infra/kubeconfig-dev.yaml"
+

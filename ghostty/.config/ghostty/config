@@ -51,6 +51,10 @@ font-size = 16
 maximize = true
 title = ghostty
 background = #000000
+background-opacity = 1
+background-image = /home/spb/Pictures/fedora-bridge.jpg
+background-image-opacity = 0.05
+background-image-fit = cover
 font-family = JetBrains Mono NL
 window-padding-x = 12
 
